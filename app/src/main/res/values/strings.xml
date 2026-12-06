@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">АвтоРус</string>
+    <string name="accessibility_description">Считывает видимый текст выбранных приложений и показывает его перевод на русский язык.</string>
+</resources>
